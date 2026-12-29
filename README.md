@@ -37,6 +37,7 @@ The repositories below are tested Python libraries and CLIs. Their example outpu
 | [hybrid-rag-eval](https://github.com/deluspeter/hybrid-rag-eval) | Scores passages with BM25 and dense cosine similarity, fuses the rankings with reciprocal rank fusion, and reports MRR, Recall@k, and nDCG@k. |
 | [rope-context-calc](https://github.com/deluspeter/rope-context-calc) | Computes RoPE inverse frequencies and wavelengths, applies Linear PI, NTK-aware, and YaRN scaling, and estimates sliding-window KV memory savings. |
 | [chunk-overlap-lab](https://github.com/deluspeter/chunk-overlap-lab) | Compares fixed-word, sentence-aware, and markdown-heading chunking by length, overlap overhead, mid-sentence splits, and packing efficiency. |
+| [agent-memory-eval](https://github.com/deluspeter/agent-memory-eval) | Benchmarks episodic and semantic agent memory retrieval with temporal decay, contradiction resolution, recall@k, and context-window packing. |
 
 ## Stack
 
