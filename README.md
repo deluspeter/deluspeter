@@ -38,6 +38,7 @@ The repositories below are tested Python libraries and CLIs. Their example outpu
 | [rope-context-calc](https://github.com/deluspeter/rope-context-calc) | Computes RoPE inverse frequencies and wavelengths, applies Linear PI, NTK-aware, and YaRN scaling, and estimates sliding-window KV memory savings. |
 | [chunk-overlap-lab](https://github.com/deluspeter/chunk-overlap-lab) | Compares fixed-word, sentence-aware, and markdown-heading chunking by length, overlap overhead, mid-sentence splits, and packing efficiency. |
 | [agent-memory-eval](https://github.com/deluspeter/agent-memory-eval) | Benchmarks episodic and semantic agent memory retrieval with temporal decay, contradiction resolution, recall@k, and context-window packing. |
+| [agent-context-compressor](https://github.com/deluspeter/agent-context-compressor) | Compares truncation and extractive summarization policies for agent conversation history under a token budget and measures key-fact retention. |
 
 ## Stack
 
