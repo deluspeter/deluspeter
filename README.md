@@ -16,6 +16,7 @@
   <img alt="Long context" src="https://img.shields.io/badge/Long--Context-2A2150?style=for-the-badge">
   <img alt="RAG" src="https://img.shields.io/badge/RAG-5C4A96?style=for-the-badge">
   <img alt="Agent memory" src="https://img.shields.io/badge/Agent%20Memory-3D3424?style=for-the-badge">
+  <a href="https://deluspeter.github.io"><img alt="Blog" src="https://img.shields.io/badge/Blog-2A2150?style=for-the-badge&logo=rss&logoColor=E4C58A"></a>
 </p>
 
 ## About
